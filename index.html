@@ -1,51 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Web Layout</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Web Elements</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-    <header>
-        <nav class="navbar">
-            <div class="logo">DecodeLabs</div>
-            <ul class="nav-links">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <div class="container">
+    <h1>Interactive Web Elements</h1>
 
-    <section class="hero">
-        <h1>Responsive Web Layout</h1>
-        <p>Build once, looks perfect everywhere.</p>
-        <button>Get Started</button>
-    </section>
+   
+    <button id="darkBtn">Dark Mode</button>
 
-    <section class="cards">
-        <div class="card">
-            <h2>Responsive</h2>
-            <p>Works perfectly on all screen sizes.</p>
-        </div>
+   
+    <div class="card">
+      <h2>Counter</h2>
+      <p id="count">0</p>
 
-        <div class="card">
-            <h2>Modern Design</h2>
-            <p>Clean layout with smooth spacing.</p>
-        </div>
+      <button id="increase">+</button>
+      <button id="decrease">-</button>
+      <button id="reset">Reset</button>
+    </div>
 
-        <div class="card">
-            <h2>Flexible</h2>
-            <p>Built using Flexbox and Media Queries.</p>
-        </div>
-    </section>
+  
+    <div class="card">
+      <h2>Show / Hide Text</h2>
 
-    <footer>
-        <p>© 2026 DecodeLabs Project</p>
-    </footer>
+      <button id="toggleText">Show Message</button>
 
+      <p id="message" class="hidden">
+        Welcome to DecodeLabs Frontend Project 
+      </p>
+    </div>
+
+  
+    <div class="card">
+      <h2>Dynamic Image</h2>
+
+      <img
+        id="image"
+        src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+        alt="nature"
+      />
+
+      <button id="changeImage">Change Image</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
